@@ -39,3 +39,4 @@ when you create a data stream, data 360 attempts to detect the data types of eac
 
 Exception is that DLO field with number can mapped to DMO field with text type.
 
+<img width="1216" height="582" alt="image" src="https://github.com/user-attachments/assets/ed95ebc2-b740-425a-8612-e3211a704901" />
