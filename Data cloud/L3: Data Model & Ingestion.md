@@ -72,3 +72,8 @@ Now here the Upsert will be the problem if I change the email Address of that re
 <img width="1159" height="471" alt="image" src="https://github.com/user-attachments/assets/e6c0167a-1577-4a65-9db7-b377fa2dacd4" />
 
 <hr>
+
+
+## Data Ingestion
+
+
