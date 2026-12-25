@@ -56,4 +56,29 @@ This is only for data extraction so you can't really update the data from here.
    
 <hr>
 
+### Data Space
+
+Data space is logical partition to organize your data for profile unification for insight or for marketing. Suppose you have brand X and that brand want to run marketing diff for diff customer, So you can logically partition the data to organize using data space.
+
+<img width="834" height="610" alt="image" src="https://github.com/user-attachments/assets/09ffc26a-d43a-4638-a694-ef227d26861f" />
+
+You can segregate the data, metadata and processes by categories, such as brand, region or department. once segregated, users can be granted access to a data space. 
+
+**During data ingestion phase, we decide in which data space we want to store new data stream.**
+
+#### Implement Data Space
+
+Every data cloud org is created with default data space. until you create other data spaces, all data cloud objects are mapped to default data space.
+
+1. go to data cloud setup
+2. under feature management, click data spaces.
+3. click new and give the data space a unique name that identifies its brand, region or department.
+4. Enter Unique Data space PREFIX. starting with letter and including upto 3 alphanumeric chars.
+5. after you save you cant change prefix.
+
+For example: If the individual DMO is in two data spaces: Data space 1 with prefix DS1 and data space 2 with prefix DS2. When the individual DMO is mapped to the data spaces, the object API names are DS1_individual_dlm and DS2_individual_dlm. So that's why prefix are important to identify same entity among diff data spaces.
+
+<hr>
+
+
 
