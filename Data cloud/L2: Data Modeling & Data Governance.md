@@ -17,3 +17,25 @@ Data Model:
 <img width="1331" height="698" alt="image" src="https://github.com/user-attachments/assets/817c2d30-564b-4411-9e95-3cb14044ec3a" />
 
 
+Standard entities are predefined such as Individual Entity, Unified Individual entity, Unified Link Individual. If your requirement is about sales and revenue then you will be using standard Sales Order, Sales Order Product etc Entities. In case service area then case, work order entities. You can create the custom entities if required as per requirement or design. Why standard are important? Salesforce already have designed predefined algorithms like identity resolution, matching rules will work by default on standard entities. As data cloud consultant you'll need to understand this first. 
+
+Subject Area:
+
+Salesforce introduces the subject Area concept, It's a logical grouping. 
+
+<img width="1221" height="548" alt="image" src="https://github.com/user-attachments/assets/ae9e0619-d301-4254-a244-c2c14dc15a6a" />
+
+The customer 360 model reduced the complexities of integrating data across cloud applications by providing standardized data guidelines. the customer 360 data model is organized into subject areas. Each area represent a major business activity such as customer information, product or enagagement data.
+
+A subject Area consist of data model objects (DMO's).
+
+So what we are trying to get is if we have multiple data source like lets say we are getting account information from aws if some form so that we'll goin to map with out standard entity. 
+
+<hr>
+
+#### Data types in Data 360
+
+when you create a data stream, data 360 attempts to detect the data types of each field. when mapping the data lake DLO object to DMO, the data type of DLO field must match the data type of DMO field.
+
+Exception is that DLO field with number can mapped to DMO field with text type.
+
