@@ -44,3 +44,28 @@ When something is not Engagement or Profile then it associate with "Other" as da
 <img width="1186" height="532" alt="image" src="https://github.com/user-attachments/assets/87695fa3-c0bb-4e68-83da-bf4c721dab59" />
 
 <hr>
+
+### Setting Primary Keys
+
+Before setting Primary Keys you must analyze the data before.  PRIMARY KEY is Mandatory!
+
+<img width="1208" height="556" alt="image" src="https://github.com/user-attachments/assets/ff063b42-c07a-4e5a-aa4b-99271b61c76f" />
+
+here in individual information DMO, we have individual ID as the primary KEY. But in contact Points there is no single source of truth that tells use which column should act as a primary key. So this should be analyzed in planning phase.
+
+How can we solve this problem where we dont have any primary key. Here we can think about approaches! first will be to analyze the data if it's still not possible then you can use formula field like structure. Lets say merging two or more fields to gether with some random joining operator and create a primary key.
+
+<img width="1201" height="612" alt="image" src="https://github.com/user-attachments/assets/9ca5b8e1-2944-4df7-8e86-62c5e2ecfd44" />
+
+Lets say we have data:
+
+Member Id: 1312 and Email: K@gmail.com
+
+now the primary key defination will be 1312_k@gmail.com. 
+
+Now here the Upsert will be the problem if I change the email Address of that record. Suppose email changes then whatsoever record we are updating or trying to update will create a new record in DB.
+
+<img width="1185" height="608" alt="image" src="https://github.com/user-attachments/assets/a709e2e0-d443-490b-b49f-9dee834b5a3f" />
+
+**So that's why IMMUTABLE FIELDS are needed in case of PRIMARY KEY.**
+
