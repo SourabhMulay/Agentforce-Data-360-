@@ -40,3 +40,20 @@ Standard features of Data 360.
 <img width="1494" height="803" alt="image" src="https://github.com/user-attachments/assets/b69d1443-590e-4af6-890b-3165adf7778f" />
 
 
+2. Profile Explorer
+
+   Profile explorer in salesforce data 360 is tool that provides a comprehensive and unified view of customer profile. It allows users to search and explore unified individual or account profiles by attributes such as name, email, phone or ID. This unified profile serves as a single source of truth for customer data, incorporating behavioral, historical and contact information from various sources.
+
+You can search by attributes as well.
+
+3. Query Editor
+
+   Data 360 uses SQL queries to fetch the data. You can build, execute the query in query editor. on DMO, DLO, Calculated insights you can run the query.
+
+This is only for data extraction so you can't really update the data from here.
+
+<img width="1490" height="824" alt="image" src="https://github.com/user-attachments/assets/3174da9f-3aa0-4163-b0af-8972fa7a22c7" />
+   
+<hr>
+
+
