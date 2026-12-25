@@ -40,3 +40,8 @@ when you create a data stream, data 360 attempts to detect the data types of eac
 Exception is that DLO field with number can mapped to DMO field with text type.
 
 <img width="1216" height="582" alt="image" src="https://github.com/user-attachments/assets/ed95ebc2-b740-425a-8612-e3211a704901" />
+
+Harmonization will fail if you suck with field data type mapping at front. Once DLO is created then you cant change the data type of its fields. 
+
+<img width="1194" height="575" alt="image" src="https://github.com/user-attachments/assets/86a87a32-b386-4995-9208-a91aaefb73ab" />
+
