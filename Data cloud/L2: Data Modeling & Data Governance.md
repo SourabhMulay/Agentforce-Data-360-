@@ -63,3 +63,19 @@ The DMO (Data Model Objects) are highly normalized. and example of Denormalized 
 <img width="1211" height="632" alt="image" src="https://github.com/user-attachments/assets/2e74418a-58bd-40dd-aeca-c242366c7486" />
 
 <hr>
+
+### primary Key, Foreign Key, Cardinality.
+
+<img width="1093" height="629" alt="image" src="https://github.com/user-attachments/assets/afd556a3-04fd-4ef9-9ba3-cebf3a633638" />
+
+Now here salesforce order connected with sales order product by 1:n relationship and with individual by n:1 relationship. So this is defined by cardinality. (Example: here one individual can have n number of sales order). 
+
+Primary Key uniquely identify the record in table.
+
+Foreign key is column or set of column in relational db's table that establish a link between data in two table. it exist typically on child's table. 
+
+<img width="1230" height="630" alt="image" src="https://github.com/user-attachments/assets/4c372943-2162-4564-809a-a5e8e2cc6a6b" />
+
+So on child (Sales Product) we have sales order as foreign key so it identify parent which is sales order. and on child sales order we have parent reference named sold to customer as foreign key which identifies the individual.
+
+
