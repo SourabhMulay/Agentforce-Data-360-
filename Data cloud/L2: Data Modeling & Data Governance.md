@@ -92,3 +92,4 @@ So on child (Sales Product) we have sales order as foreign key so it identify pa
 
 <img width="1209" height="602" alt="image" src="https://github.com/user-attachments/assets/9fc2cf86-5155-413d-9801-a08ebc87ab59" />
 
+<img width="1600" height="366" alt="image" src="https://github.com/user-attachments/assets/b849e2f3-87dd-4146-8d28-02ac9fc358af" />
