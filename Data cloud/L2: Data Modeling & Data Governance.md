@@ -45,3 +45,15 @@ Harmonization will fail if you suck with field data type mapping at front. Once 
 
 <img width="1194" height="575" alt="image" src="https://github.com/user-attachments/assets/86a87a32-b386-4995-9208-a91aaefb73ab" />
 
+<hr>
+
+
+### Data Normalization and Denormalization
+
+Normalization means breaking down the data into separate tables or objects, so piece of data is stored in only one place. the primary benefit is that it improve the data integrity, reduces data redundancy. can be very efficient data model for datasets with repetition in attributes. 
+
+Denormalization means, It introduced redundancy by persisting data as column attributes instead of related table. It improve query performance, querying like single table that contains all needed values are usually faster and more efficient heavy applications. 
+
+but in normalization it increases the query complexity, usually involve joins in multiple table and it impact the performance. 
+
+and in denormalization it introduce data redundancy and maintenance. same data is stored in multiple places so it increase the storage risk. 
