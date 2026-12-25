@@ -78,4 +78,13 @@ Foreign key is column or set of column in relational db's table that establish a
 
 So on child (Sales Product) we have sales order as foreign key so it identify parent which is sales order. and on child sales order we have parent reference named sold to customer as foreign key which identifies the individual.
 
+<hr>
+
+## Data Governance & Ethics
+
+<img width="1186" height="563" alt="image" src="https://github.com/user-attachments/assets/ae1dbfe1-5cf0-4b1e-96ab-972c094e40eb" />
+
+<img width="1192" height="665" alt="image" src="https://github.com/user-attachments/assets/d53646cb-fe60-44e2-828f-02e81c91ca01" />
+
+<img width="1133" height="566" alt="image" src="https://github.com/user-attachments/assets/b2f38836-23ab-4d85-a10b-64f84ecd19bd" />
 
