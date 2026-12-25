@@ -26,3 +26,21 @@ Frequently used DMO's:
 
 The individual DMO represent person or a customer, it take like firstname, lastname, dob. Case DMO is nothing but a support tickets data (service cloud). Contact points used for communication purposes.
 
+
+### Data Categories in Data Cloud. (Profile, Engagement and Other)
+
+Data category explains what kind of data you're ingesting in data cloud. you cannot change once the category is fixed for some x amount of data. It must be decided in planning phase. 
+
+What are diff factors you should consider! **IMPORTANT: Segmentation is allowed on Profile Category Type only. Salesforce now a days allow on some DMO's which are engagement type.** You cannot run segmentation of "Other" Category!!! 
+
+<img width="1189" height="603" alt="image" src="https://github.com/user-attachments/assets/3f566f0e-d5b3-4a92-a17a-164ad427e04c" />
+
+Engagement Data: Event time field plays important role here. that field is immutable. Because it answers "when something happened" like when customer booked resort. (Bookings, claims, Orders) So this is event driven data.
+
+<img width="1212" height="634" alt="image" src="https://github.com/user-attachments/assets/68bc284a-57d5-4a26-8cdd-666c259b719a" />
+
+When something is not Engagement or Profile then it associate with "Other" as data category. (NO SEGMENTATION ALLOWED)
+
+<img width="1186" height="532" alt="image" src="https://github.com/user-attachments/assets/87695fa3-c0bb-4e68-83da-bf4c721dab59" />
+
+<hr>
