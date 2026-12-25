@@ -17,3 +17,10 @@ So if you have multiple orgs, you can use data cloud one to connect data cloud t
 
 ## Data Cloud Sandboxes
 
+How Data 360 works in sandbox env?  Data cloud support all sort of sandboxes (Developer, developer pro, partial copy, full copy).
+No actual data gets replicated but only the metadata! usually full copy took data as well but that's not the case with data 360.
+
+Not all data cloud features works in sandbox! checkout the documentation:
+
+https://help.salesforce.com/s/articleView?language=en_US&id=data.c360_a_data_cloud_sandbox.htm&type=5
+
