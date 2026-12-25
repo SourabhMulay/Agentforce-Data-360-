@@ -78,6 +78,41 @@ Every data cloud org is created with default data space. until you create other 
 
 For example: If the individual DMO is in two data spaces: Data space 1 with prefix DS1 and data space 2 with prefix DS2. When the individual DMO is mapped to the data spaces, the object API names are DS1_individual_dlm and DS2_individual_dlm. So that's why prefix are important to identify same entity among diff data spaces.
 
+Create Data space:
+
+<img width="1490" height="785" alt="image" src="https://github.com/user-attachments/assets/2f13608f-9739-437a-9d8c-bb4eeace54fb" />
+
+How to provide permissions? 
+
+By default the users with standard permission set (Except data cloud architect) are granted access to default data space. 
+
+Create additional permission sets and customize which data space they're associated with to change how users can view, update or manipulate data in your orgs data space.
+
+process:
+
+1. Permission sets
+2. Select permission set you want to associate data space with.
+3. Under apps select data cloud data space management.
+4. for data spaces click edit. select data spaces to associate with.
+5. To add feature permissions within an associated data space, click a data space name and click edit.
+6. select whether the users associated with the permission set can customize features or only view them.
+
+<img width="2904" height="1244" alt="image" src="https://github.com/user-attachments/assets/52a6b803-9b9c-4561-bd08-27e74f97c034" />
+
+<img width="1484" height="595" alt="image" src="https://github.com/user-attachments/assets/e80b88c1-b86a-4169-911a-fda003c65372" />
+
+
+click on data space whom access is provided:
+
+<img width="1493" height="657" alt="image" src="https://github.com/user-attachments/assets/b32fa950-52c6-4020-bd26-2a2de4751054" />
+
+<img width="2300" height="1316" alt="image" src="https://github.com/user-attachments/assets/fe045c3a-2e8a-46cd-a67e-e8954f8531d3" />
+
+Object Permissions:
+
+<img width="1273" height="691" alt="image" src="https://github.com/user-attachments/assets/aaf08f74-3c42-4e8b-ac82-c724ddd7bcd8" />
+
+
 <hr>
 
 
