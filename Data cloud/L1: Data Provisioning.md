@@ -36,4 +36,7 @@ Standard features of Data 360.
 
    You can show up to 10 columns, which are organised alphabetically by default. You can also sort the data.
 
-   
+
+<img width="1494" height="803" alt="image" src="https://github.com/user-attachments/assets/b69d1443-590e-4af6-890b-3165adf7778f" />
+
+
