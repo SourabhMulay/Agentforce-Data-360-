@@ -24,3 +24,16 @@ Not all data cloud features works in sandbox! checkout the documentation:
 
 https://help.salesforce.com/s/articleView?language=en_US&id=data.c360_a_data_cloud_sandbox.htm&type=5
 
+<hr>
+
+Standard features of Data 360.
+
+1. Data Explorer
+
+   Data explorer is user interface tool that allows user to view and interact with data from various objects such as Data Lake Objects (DLO), Data Model Objects (DMO's), calculated Insights Objects Or Data Graph.
+
+   Here you can personalized your view by editing the columns and use filters to show only the most relevant data for the selected objects.
+
+   You can show up to 10 columns, which are organised alphabetically by default. You can also sort the data.
+
+   
