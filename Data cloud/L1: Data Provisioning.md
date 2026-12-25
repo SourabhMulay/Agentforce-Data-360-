@@ -112,7 +112,6 @@ Object Permissions:
 
 <img width="1273" height="691" alt="image" src="https://github.com/user-attachments/assets/aaf08f74-3c42-4e8b-ac82-c724ddd7bcd8" />
 
-
 <hr>
 
 
