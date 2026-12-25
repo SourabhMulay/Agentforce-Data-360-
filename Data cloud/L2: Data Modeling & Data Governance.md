@@ -61,3 +61,5 @@ and in denormalization it introduce data redundancy and maintenance. same data i
 The DMO (Data Model Objects) are highly normalized. and example of Denormalized data is DLO's, Activations, Data graphs. 
 
 <img width="1211" height="632" alt="image" src="https://github.com/user-attachments/assets/2e74418a-58bd-40dd-aeca-c242366c7486" />
+
+<hr>
