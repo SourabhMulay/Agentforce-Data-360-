@@ -88,3 +88,7 @@ So on child (Sales Product) we have sales order as foreign key so it identify pa
 
 <img width="1133" height="566" alt="image" src="https://github.com/user-attachments/assets/b2f38836-23ab-4d85-a10b-64f84ecd19bd" />
 
+## Prepare data dictionary
+
+<img width="1209" height="602" alt="image" src="https://github.com/user-attachments/assets/9fc2cf86-5155-413d-9801-a08ebc87ab59" />
+
