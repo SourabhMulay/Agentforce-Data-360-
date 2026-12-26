@@ -452,3 +452,4 @@ Streaming process kind of like record comes in then we apply transforms and then
 
 <img width="1196" height="404" alt="image" src="https://github.com/user-attachments/assets/61afe8c3-3af0-41ff-b1e6-49efb9423762" />
 
+<img width="1226" height="523" alt="image" src="https://github.com/user-attachments/assets/359ec41b-a3d0-4d6c-be08-63e3750c210b" />
