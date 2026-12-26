@@ -142,3 +142,15 @@ How to create a Data Kit:
 It has multiple things which we can include:
 
 <img width="2432" height="8214" alt="image" src="https://github.com/user-attachments/assets/54f424d1-1180-48a9-bf01-1a9e8eda631b" />
+
+You can also edit the publishing sequence. The data stream we already have discussed but here you can see the option "Data Stream Bundle".
+
+What is Data Stream Bundle? It also called as Data Bundle. It's predefined , customizable group of objects, mappings, and definitions that accelerates and simplify bringing external or salesforce data into the data 360 env. 
+
+A data bundle is defined by salesforce and acts as a ready to use data stream definition, including all necessary mappings from data source to the data 360 (DMO) structure. 
+
+It includes, Related Data Objects, Field Mappings, Schema Definitions.
+
+In Salesforce Data 360 (Data Cloud), a Data Stream Bundle is a collection of related data streams grouped together so they can be managed and deployed as a package. Think of it like a folder or package containing multiple data streams. Instead of packaging each data stream individually, you can group related streams into a bundle.
+
+
