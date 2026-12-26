@@ -88,5 +88,7 @@ Available Ingestion methods:
 
 <img width="1186" height="559" alt="image" src="https://github.com/user-attachments/assets/289b621b-4afd-4a29-a87d-22c821f78566" />
 
+#### Salesforce Ingestion Approaches
 
+Bulk Ingestion and streaming ingestion are two foundational approaches for bringing data into analytics or data platforms, each with distinct strength and use cases. 
 
