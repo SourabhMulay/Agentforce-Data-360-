@@ -115,3 +115,23 @@ As first step is to identify the data source and then you'll need to create a en
 We leverage the FORMULA FIELDs to enhance or enrich source data for mapping.
 
 <img width="1183" height="564" alt="image" src="https://github.com/user-attachments/assets/0659c8f6-18bd-4ff6-be22-61fe44812807" />
+
+<hr>
+
+### Data Kits
+
+Data kit is a specialized packaging mechanism primarily associated with data 360 that groups related metadata components that making it easier to migrate, deploy and version data cloud configurations across multiple salesforce environment orgs. 
+
+<img width="1195" height="536" alt="image" src="https://github.com/user-attachments/assets/9c18cdde-7778-4b36-bf58-e1de9a1a0374" />
+
+There are two types of Data kits, 
+
+1. Standard Data Kit:
+
+   Designed for interactive / manual deployments, such as packaging bundles for customers or sharing betwn Orgs. Used for smaller and more ad hoc migration scenarios.
+
+3. DEVOps Data Kit
+
+   Engineered for automating deployments across sandboxes, staging and product environments. Ideal for CICD. it's equipped for advanced version control and compliance need.
+
+   
