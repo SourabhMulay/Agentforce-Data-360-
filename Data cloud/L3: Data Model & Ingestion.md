@@ -436,4 +436,17 @@ Through Streaming API as well we can send the data in format of JSON.
 
 <img width="1178" height="435" alt="image" src="https://github.com/user-attachments/assets/9803424d-7fe2-4dcb-ba18-6597cfb096fe" />
 
+So the transformation can be done from source DLO to target DLO. like what we need to achieve as end results is Target DLO.
+
+<img width="1147" height="537" alt="image" src="https://github.com/user-attachments/assets/50271246-6ae8-4bb8-9fa3-41235918942a" />
+
+in streaming data transform the source and target should be different. It's cautiously running process. 
+
+For batch data transform use when to crate repeatable series of operations to transform your data and load it into the target for further usage. 
+
+<img width="1157" height="523" alt="image" src="https://github.com/user-attachments/assets/04b183d9-8f19-49ce-add3-ae0aae3eda13" />
+
+<img width="1125" height="422" alt="image" src="https://github.com/user-attachments/assets/09d17d53-3b8b-4883-87b3-1a752bcd779b" />
+
+Streaming process kind of like record comes in then we apply transforms and then we get the transformed record and the process restricted till DLO. and if we talk about Batch Transform data stored in DLO at front and we can map it to DMO so we can apply the transformations on both DLO and DMOs in this case.
 
