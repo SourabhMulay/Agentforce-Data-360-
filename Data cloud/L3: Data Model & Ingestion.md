@@ -76,4 +76,12 @@ Now here the Upsert will be the problem if I change the email Address of that re
 
 ## Data Ingestion
 
+<img width="1215" height="643" alt="image" src="https://github.com/user-attachments/assets/81fbc91f-3ace-4884-9951-73bd4dcbe3a0" />
+
+Step by step approach to be followed on Data Ingestion.
+
+1st step is to identify the data sources! Salesforce provided the connectors by default so you can connect with that external system with appropriate authentication. Then select the Object or data set, likely if you wanted to fetch the cases or accounts then select that standard entity in data cloud. You must define the data stream properties. (like for engagement category the event based fields needs to be set.) then you'll have to confirm the data source object schema. then you can apply transformations to transform the data and then configure the refresh mode and set the schedule. (Refresh Settings)
+
+<img width="1095" height="620" alt="image" src="https://github.com/user-attachments/assets/70068eac-be2d-4fc1-9091-4edc47c57a63" />
+
 
