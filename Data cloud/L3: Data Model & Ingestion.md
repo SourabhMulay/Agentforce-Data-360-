@@ -94,4 +94,24 @@ Bulk Ingestion and streaming ingestion are two foundational approaches for bring
 
 <img width="1181" height="530" alt="image" src="https://github.com/user-attachments/assets/535d3650-f89d-4f7b-a310-d9e09becb650" />
 
+Live events can be streamed and streaming cannot process large data volume. It's volume vs speed kind of comparision.
 
+Look back Windows and delivery methods:
+
+In Salesforce Data 360, a Lookback Window defines how far back in time the system should look at historical data when evaluating records or events.
+
+<img width="1206" height="614" alt="image" src="https://github.com/user-attachments/assets/e6201fc1-19f4-4368-8cd7-5b3b0c27fb60" />
+
+<hr>
+
+### Ingestion Flow Overview
+
+<img width="1183" height="568" alt="image" src="https://github.com/user-attachments/assets/1351efc4-b5da-4771-a3ca-d82fd4f0c6ef" />
+
+As first step is to identify the data source and then you'll need to create a entity called Data Stream. Using data stream you can pull the data in data space. Once data is ingested in data cloud then system will create a Data Lake Object (DLO). Data will also be available in DSO (Data source object) and data in dso is raw. you can also do batch or streaming transformations (JOINING multiple table etc) and then data moved to DLO (Source data hydrated with transformations).
+
+<img width="1197" height="616" alt="image" src="https://github.com/user-attachments/assets/b07e20b3-c067-416b-9079-66f2213d8a9d" />
+
+We leverage the FORMULA FIELDs to enhance or enrich source data for mapping.
+
+<img width="1183" height="564" alt="image" src="https://github.com/user-attachments/assets/0659c8f6-18bd-4ff6-be22-61fe44812807" />
