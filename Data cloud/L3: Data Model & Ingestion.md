@@ -201,3 +201,21 @@ So if we have formula with type: Date then date-time converts to Date through fo
 
 <img width="2876" height="1196" alt="image" src="https://github.com/user-attachments/assets/0bf2f89e-a81c-4cfa-b64d-02b09ac6d8c6" />
 
+<img width="2868" height="1128" alt="image" src="https://github.com/user-attachments/assets/3baeffca-70b3-4fea-954c-ed36832df233" />
+
+Created a Data Stream:
+
+<img width="2442" height="1348" alt="image" src="https://github.com/user-attachments/assets/033b02b4-b7ae-43e3-bba9-b0b167269940" />
+
+Create a new data Stream for custom Object:
+
+<img width="2840" height="1442" alt="image" src="https://github.com/user-attachments/assets/4b92279f-d29b-41bf-8f95-e5508efcc0ba" />
+
+<img width="2876" height="1516" alt="image" src="https://github.com/user-attachments/assets/00415089-6930-4444-8bc9-2f77b54b5780" />
+
+<img width="2868" height="1466" alt="image" src="https://github.com/user-attachments/assets/2a32a3e2-f4ef-414c-bc10-f8a9cd9d1147" />
+
+<hr>
+
+## Data Ingestion From S3
+
