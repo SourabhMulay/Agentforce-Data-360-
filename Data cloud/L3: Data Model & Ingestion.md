@@ -235,3 +235,29 @@ Connector is Active Now:
 
 <img width="2446" height="490" alt="image" src="https://github.com/user-attachments/assets/b2b4b9a5-014f-451d-93b6-5e4e38bcf9e2" />
 
+Now create a Data Stream:
+
+<img width="2446" height="490" alt="image" src="https://github.com/user-attachments/assets/96ea6f26-3a47-423d-803d-f7918aa24b19" />
+
+<img width="2842" height="1358" alt="image" src="https://github.com/user-attachments/assets/0a052a8a-45a3-4dce-93c9-65a31f794fe2" />
+
+Now select the properties:
+
+<img width="2804" height="1470" alt="image" src="https://github.com/user-attachments/assets/0216e8d0-ca79-4604-af20-1a1ad0b130f7" />
+
+<img width="2770" height="1436" alt="image" src="https://github.com/user-attachments/assets/e4814ea3-6e5d-4c78-818f-9a51c0e7a059" />
+
+create few formula fields as well.
+
+<img width="2798" height="1464" alt="image" src="https://github.com/user-attachments/assets/2f79c907-6d93-4c1d-a647-cfb174da37f4" />
+
+<img width="2782" height="1444" alt="image" src="https://github.com/user-attachments/assets/b653dccd-172e-48b1-9613-ec9d8366770f" />
+
+Frequency you can set as per your requirements:
+
+<img width="2808" height="1464" alt="image" src="https://github.com/user-attachments/assets/29f0a039-1a6d-49d5-a238-ee6510f7ebf1" />
+
+Created a Data Stream:
+
+<img width="2466" height="1288" alt="image" src="https://github.com/user-attachments/assets/d813189a-31c2-4fe8-8575-39e7bee02211" />
+
