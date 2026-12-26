@@ -161,4 +161,40 @@ For Hands on activity install the package:
 
 Assign Car on Rental Admin permission set to user.
 
+create some data by ruuning:
+
+````
+System.debug('Starting comprehensive test data creatio
+n...');
+try {
+ // Step 1: Clear existing test data first
+ Map<String, Integer> deletionCounts =
+ CarDataPreparationService.clearExistingTestData();
+
+ // Step 2: Create comprehensive test data
+ System.debug('📝 Creating new test data...');
+
+ Map<String, List<SObject>> testData =
+ CarDataPreparationService.createComprehensiveTestDat
+a();
+ // Log results
+ System.debug('✅ Test data creation completed succes
+sfully!');
+ System.debug('📊 Summary:');
+ System.debug('Cars created: ' + testData.get('car
+s').size());
+ System.debug('Contacts : ' + testData.get('contact
+s').size());
+ System.debug('Bookings : ' + testData.get('booking
+s').size());
+ System.debug('Reviews : ' + testData.get('reviews').
+size());
+} catch (Exception e) {
+ System.debug('❌ Error creating test data: ' + e.get
+Message());
+ System.debug('Stack trace: ' + e.getStackTraceString
+());
+}
+
+````
 
