@@ -179,3 +179,23 @@ To see Data cloud setup option you must have data cloud architect permission set
 You can change the name of connected org, it's a good practice to maintain.
 
 <img width="2978" height="1530" alt="image" src="https://github.com/user-attachments/assets/1aa3eccd-1735-4ca5-b26c-e176a8a2ac62" />
+
+
+<hr>
+
+## Data Ingestion
+
+Open a data cloud application and create a new Stream:
+
+We'll fetch it from CRM for now: (Contact Data)
+
+<img width="2806" height="1430" alt="image" src="https://github.com/user-attachments/assets/0277b3ed-5158-4379-a50a-eab0c0a7b002" />
+
+<img width="2852" height="1454" alt="image" src="https://github.com/user-attachments/assets/691d65b5-abd5-41bf-85a6-9a9155dd0e57" />
+
+Lets see why formula fields! 
+
+Suppose we have two data sources one is Salesforce and Other is AWS. and Both Getting Contact Details lets say Contacts from CRM and AWS_Contact from AWS. Now both have field BIRTH DATE, when we are getting it from SF it's in timestamp format and from AWS's format is Date format. So we need to mapped both to individual entity.
+
+So if we have formula with type: Date then date-time converts to Date through formula field and from AWS as well there is no need as the data was field type Date only.
+
