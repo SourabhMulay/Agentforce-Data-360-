@@ -153,4 +153,6 @@ It includes, Related Data Objects, Field Mappings, Schema Definitions.
 
 In Salesforce Data 360 (Data Cloud), a Data Stream Bundle is a collection of related data streams grouped together so they can be managed and deployed as a package. Think of it like a folder or package containing multiple data streams. Instead of packaging each data stream individually, you can group related streams into a bundle.
 
+<hr>
+
 
