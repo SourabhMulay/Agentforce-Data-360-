@@ -430,5 +430,10 @@ curl --location 'https://g-ygcnbxg83dcyrrgyztczt0my.c360a.salesforce.com/api/v1/
 
 Through Streaming API as well we can send the data in format of JSON.
 
+<hr>
+
+### Data Transform
+
+<img width="1178" height="435" alt="image" src="https://github.com/user-attachments/assets/9803424d-7fe2-4dcb-ba18-6597cfb096fe" />
 
 
