@@ -135,3 +135,10 @@ There are two types of Data kits,
    Engineered for automating deployments across sandboxes, staging and product environments. Ideal for CICD. it's equipped for advanced version control and compliance need.
 
    
+How to create a Data Kit:
+
+<img width="2940" height="1288" alt="image" src="https://github.com/user-attachments/assets/ec3e2118-cfce-4eb3-b663-a4afc76beaa3" />
+
+It has multiple things which we can include:
+
+<img width="2432" height="8214" alt="image" src="https://github.com/user-attachments/assets/54f424d1-1180-48a9-bf01-1a9e8eda631b" />
