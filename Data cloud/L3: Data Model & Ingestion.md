@@ -427,3 +427,8 @@ curl --location 'https://g-ygcnbxg83dcyrrgyztczt0my.c360a.salesforce.com/api/v1/
 --header 'Authorization: Bearer <DATA CLOUD TOKEN>'
 
 ````
+
+Through Streaming API as well we can send the data in format of JSON.
+
+
+
