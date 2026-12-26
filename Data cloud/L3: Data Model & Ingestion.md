@@ -450,3 +450,5 @@ For batch data transform use when to crate repeatable series of operations to tr
 
 Streaming process kind of like record comes in then we apply transforms and then we get the transformed record and the process restricted till DLO. and if we talk about Batch Transform data stored in DLO at front and we can map it to DMO so we can apply the transformations on both DLO and DMOs in this case.
 
+<img width="1196" height="404" alt="image" src="https://github.com/user-attachments/assets/61afe8c3-3af0-41ff-b1e6-49efb9423762" />
+
