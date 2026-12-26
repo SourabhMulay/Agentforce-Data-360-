@@ -274,4 +274,10 @@ The point to be noted is that now we have created the data lake objects and the 
 
 <hr>
 
+### Ingestion API
+
+Ingestion API provides the RESTful interface supporting both bulk and streaming interaction pattern. Patterns are nothing but a Streaming or a Bulk way of ingesting data. Streaming supports JSON and Bulk supports CSV. It's JOB based insertion. 
+
+<img width="1096" height="516" alt="image" src="https://github.com/user-attachments/assets/fca542c1-bf86-4282-9f50-2ec9eaca1863" />
+
 
