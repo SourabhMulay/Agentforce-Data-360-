@@ -280,4 +280,150 @@ Ingestion API provides the RESTful interface supporting both bulk and streaming 
 
 <img width="1096" height="516" alt="image" src="https://github.com/user-attachments/assets/fca542c1-bf86-4282-9f50-2ec9eaca1863" />
 
+First step is to setup a Connector, for every system you wanted to connect you need a connector. So create and configure a connector in data cloud setup for each external System, This involves Uploading a YAML schema that defines the different event types (Objects) and their fields.
 
+Then you'll go and create a Data Stream. 
+
+Then you'll create a connected application. You need to setup a Oauth to extract the access token. Here you'll need to define the scopes like: CDP Ingest API, refresh token. (Salesforce suggest JWT Token).
+
+In this activity we'll goin to create a connector and using API's we'll goin to ingest the data in Data 360.
+
+<img width="2976" height="1492" alt="image" src="https://github.com/user-attachments/assets/5bf4eb2a-f976-4eed-83c0-e4d85d6993ca" />
+
+Upload the schema:
+
+````
+openapi: 3.0.3
+components:
+  schemas:
+    car_readings:
+      type: object
+      properties:
+        booking_id:
+          type: string
+        datetime:
+          type: string
+          format: date-time
+        state_of_charge:
+          type: number
+        odometer_update:
+          type: number
+        reading_id:
+          type: string
+    performance_summary:
+      type: object
+      properties:
+        booking_id:
+          type: string
+        datetime:
+          type: string
+          format: date-time
+        daily_vur:
+          type: number
+````
+
+<img width="2970" height="2186" alt="image" src="https://github.com/user-attachments/assets/94b61589-6168-49cd-881c-f374d3f30f3c" />
+
+After setting up the connector we need to create a Data Stream. Select Ingestion API here!
+
+<img width="2824" height="1494" alt="image" src="https://github.com/user-attachments/assets/898d1a1e-3a56-459a-aa7f-cb6ad96f0d41" />
+
+We have created a Data Stream out of ingestion API / schema:
+
+<img width="2442" height="1318" alt="image" src="https://github.com/user-attachments/assets/5d1ce689-9e1d-4531-8775-885c50a1a096" />
+
+Create a external Client APP for auth Purpose and define the scopes: You can get the data cloud instance URL from data cloud setup:
+
+<img width="2896" height="1272" alt="image" src="https://github.com/user-attachments/assets/57529162-0393-4856-9bce-ecd98e0cbba1" />
+
+The process is quite easy!! 
+
+First get the access token from salesforce. 
+
+````shell
+
+curl --location '/services/oauth2/token' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--data-urlencode 'grant_type=urn:ietf:params:oauth:grant-type:jwt-bearer' \
+--data-urlencode 'assertion=<assertion>'
+
+````
+
+Once access token is received from salesforce use that token to retrieve the data cloud token.
+
+````shell
+
+curl --location '/services/a360/token' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--data-urlencode 'grant_type=urn:salesforce:grant-type:external:cdp' \
+--data-urlencode 'subject_token_type=urn:ietf:params:oauth:token-type:access_token' \
+--data-urlencode 'subject_token= <Salesforce Access Token>'
+
+````
+
+Now create a JOB.
+
+````shell
+
+curl --location 'https://g-ygcnbxg83dcyrrgyztczt0my.c360a.salesforce.com/api/v1/ingest/jobs' \
+--header 'Authorization: Bearer <Data Cloud Token>' \
+--header 'Content-Type: application/json' \
+--data '{
+  "object": "CEV-performance_summary",
+  "sourceName": "Car_Events",
+  "operation": "upsert",
+  "contentType": "CSV",
+  "lineEnding": "LF"
+}'
+
+````
+
+Parameter	Meaning
+
+object	Target Data Lake Object (DLO), here LeadHistoryLog.
+sourceName	Name identifying the source/load, here LeadHistoryDataLoad.
+operation	upsert means insert new records or update existing records.
+contentType	Incoming data format, CSV.
+lineEnding	Line-ending format used in the CSV file, LF.
+
+
+Now upload the data in csv format using upload job and provide the created JOB ID here. 
+
+
+````shell
+curl --location --request PUT 'https://g-ygcnbxg83dcyrrgyztczt0my.c360a.salesforce.com/api/v1/ingest/jobs/<JOBID>/batches' \
+--header 'Authorization: Bearer <TOKEN(DATA CLOUD)>' \
+--header 'Content-Type: text/csv' \
+--data 'File.csv'
+````
+
+Once uploaded then close the job with status: UploadComplete
+
+````shell
+curl --location --request PATCH 'https://g-ygcnbxg83dcyrrgyztczt0my.c360a.salesforce.com/api/v1/ingest/jobs/<JOBID>' \
+--header 'Authorization: Bearer <DATA CLOUD TOKEN>' \
+--header 'Content-Type: application/json' \
+--data '{
+  "state" : "UploadComplete"
+}'
+
+````
+
+You can also delete a JOB or get the status Using get and delete JOBS.
+
+DELETE:
+
+````shell
+curl --location --request DELETE 'https://g-ygcnbxg83dcyrrgyztczt0my.c360a.salesforce.com/api/v1/ingest/jobs/<JOBID>' \
+--header 'Authorization: Bearer <DATA CLOUD TOKEN>'
+````
+
+GET Status:
+
+````shell
+curl --location 'https://g-ygcnbxg83dcyrrgyztczt0my.c360a.salesforce.com/api/v1/ingest/jobs/<JOBID>' \
+--header 'Authorization: Bearer <DATA CLOUD TOKEN>'
+
+````
