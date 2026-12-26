@@ -199,3 +199,5 @@ Suppose we have two data sources one is Salesforce and Other is AWS. and Both Ge
 
 So if we have formula with type: Date then date-time converts to Date through formula field and from AWS as well there is no need as the data was field type Date only.
 
+<img width="2876" height="1196" alt="image" src="https://github.com/user-attachments/assets/0bf2f89e-a81c-4cfa-b64d-02b09ac6d8c6" />
+
