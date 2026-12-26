@@ -92,3 +92,6 @@ Available Ingestion methods:
 
 Bulk Ingestion and streaming ingestion are two foundational approaches for bringing data into analytics or data platforms, each with distinct strength and use cases. 
 
+<img width="1181" height="530" alt="image" src="https://github.com/user-attachments/assets/535d3650-f89d-4f7b-a310-d9e09becb650" />
+
+
