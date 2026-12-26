@@ -84,4 +84,9 @@ Step by step approach to be followed on Data Ingestion.
 
 <img width="1095" height="620" alt="image" src="https://github.com/user-attachments/assets/70068eac-be2d-4fc1-9091-4edc47c57a63" />
 
+Available Ingestion methods:
+
+<img width="1186" height="559" alt="image" src="https://github.com/user-attachments/assets/289b621b-4afd-4a29-a87d-22c821f78566" />
+
+
 
