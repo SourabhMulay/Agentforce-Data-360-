@@ -261,3 +261,17 @@ Created a Data Stream:
 
 <img width="2466" height="1288" alt="image" src="https://github.com/user-attachments/assets/d813189a-31c2-4fe8-8575-39e7bee02211" />
 
+Create One more data Stream from S3 (S3 Order Headers.csv):
+
+<img width="2452" height="1306" alt="image" src="https://github.com/user-attachments/assets/6d5c8e95-5f5d-4c64-b94e-1e94bed0222f" />
+
+One more: (S3 Order Line Items.csv)
+
+<img width="2432" height="1286" alt="image" src="https://github.com/user-attachments/assets/efb53fb4-cb10-408a-9eeb-d4f4417ece52" />
+
+
+The point to be noted is that now we have created the data lake objects and the data explorer can fetch the data but it limits up-to 100 rows. you can use query editor to save your queries and extract out specific record or information needed using SQL.
+
+<hr>
+
+
