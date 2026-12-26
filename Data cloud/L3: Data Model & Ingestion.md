@@ -219,3 +219,19 @@ Create a new data Stream for custom Object:
 
 ## Data Ingestion From S3
 
+Ingesting data from AWS s3 Bucket. we need to configure the connector first.
+
+<img width="2998" height="1044" alt="image" src="https://github.com/user-attachments/assets/b203fa01-1d0a-4cb1-b690-642a3d645c2c" />
+
+Click on New Connector:
+
+<img width="2906" height="1444" alt="image" src="https://github.com/user-attachments/assets/cabcb241-ffa4-4233-ac8f-91e17f1c431d" />
+
+Setup a Connection:
+
+<img width="2892" height="1324" alt="image" src="https://github.com/user-attachments/assets/48677dd4-65af-4845-9429-f44788dd04ba" />
+
+Connector is Active Now:
+
+<img width="2446" height="490" alt="image" src="https://github.com/user-attachments/assets/b2b4b9a5-014f-451d-93b6-5e4e38bcf9e2" />
+
