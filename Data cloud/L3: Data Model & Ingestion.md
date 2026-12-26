@@ -155,4 +155,10 @@ In Salesforce Data 360 (Data Cloud), a Data Stream Bundle is a collection of rel
 
 <hr>
 
+For Hands on activity install the package:
+
+> /packaging/installPackage.apexp?p0=04tWU000000HN3R password: ankitjain
+
+Assign Car on Rental Admin permission set to user.
+
 
